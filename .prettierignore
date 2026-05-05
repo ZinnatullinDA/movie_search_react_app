@@ -1,0 +1,6 @@
+**/*.tsx
+dist
+node_modules
+.pnpm-store
+package-lock.json
+.eslintrc-auto-import.json
