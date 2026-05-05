@@ -1,0 +1,42 @@
+.message {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--muted);
+  padding: 24px;
+}
+
+.message__title {
+  color: var(--text);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.message__text {
+  margin: 0;
+}
+
+.spinner {
+  align-items: center;
+  color: var(--muted);
+  display: flex;
+  gap: 12px;
+  padding: 24px 0;
+}
+
+.spinner::before {
+  animation: spin 0.8s linear infinite;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  content: '';
+  height: 24px;
+  width: 24px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

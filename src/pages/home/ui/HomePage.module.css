@@ -1,0 +1,37 @@
+.page {
+  display: grid;
+  gap: 22px;
+}
+
+.hero {
+  display: grid;
+  gap: 10px;
+  max-width: 760px;
+}
+
+.hero__title {
+  font-size: clamp(2.2rem, 6vw, 4.8rem);
+  line-height: 1;
+  margin: 0;
+}
+
+.hero__text {
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.summary {
+  color: var(--muted);
+  margin: 0;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+}
+
+.sentinel {
+  height: 1px;
+}

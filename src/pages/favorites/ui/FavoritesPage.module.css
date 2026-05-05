@@ -1,0 +1,10 @@
+.page {
+  display: grid;
+  gap: 22px;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1;
+  margin: 0;
+}

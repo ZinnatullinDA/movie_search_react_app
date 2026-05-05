@@ -1,0 +1,28 @@
+.grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+}
+
+.skeleton {
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  min-height: 390px;
+  overflow: hidden;
+}
+
+.skeleton::before {
+  animation: pulse 1.2s ease-in-out infinite;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72), transparent);
+  content: '';
+  display: block;
+  height: 100%;
+  transform: translateX(-100%);
+}
+
+@keyframes pulse {
+  to {
+    transform: translateX(100%);
+  }
+}

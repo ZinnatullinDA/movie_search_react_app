@@ -1,0 +1,6 @@
+export { getMovieById, searchMovies } from './api/movie-api'
+export { removeFavorite, selectFavoriteMovies, selectIsFavorite, toggleFavorite } from './model/favorite-movies-slice'
+export { fetchMovieDetails, resetMovieDetails } from './model/movie-details-slice'
+export { clearSearch, fetchMoreMovies, fetchMovies } from './model/movie-search-slice'
+export { selectMovieDetails, selectMovieSearch } from './model/selectors'
+export type { MovieDetails, MovieSearchResult, SearchResponse } from './types/movie'
